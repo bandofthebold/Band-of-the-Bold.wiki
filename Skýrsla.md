@@ -5,11 +5,13 @@ Fólk sem ber þennan sjúkdóm getur ekki unnið, né stjórnað þörfini til 
 
 Framkvæmdardeild stjórnar rekstri fyritækisins, og fylgist með vinnubrögðum hinna deildana.
 
-Framleiðsludeild tekur á móti fólki sem þjáist af "Bold Running" og ræðir við það um bætur, og hvernig þau eiga að kljást við þetta ástand.
+Framleiðsludeild tekur á móti fólki sem þjáist af "Bold Running" og ræðir við það um bætur, og hvernig þau eiga að kljást við þetta ástand. Þessi deild getur ekki notað Firefox út af því að þeir vilja þvinga sérstaka forsíðu, sem fer til einskis ef það er annar browser opnaður. Svo er control panel óvirkur í þessari deild út af því að allt sem þau þurfa er á Desktop.
 
-Rekstrardeildin sér um fjármál og dreifingu bóta.
+Rekstrardeildin sér um fjármál og dreifingu bóta. Þeir nota google docs, því þeir vilja ekki installa Excel.
 
 Tölvudeildin er staðsett í kjallaranum, og fær enga virðingu eða peninga. Þau sjá um tölvumál, annars fá þau ekki mat.
+
+Allar deildir eru með sinn eigin prentara.
 
 Ingólfur sá um byggingu vefsíðunar.
 Ólafur setti upp serverin, og sá til þess að Sæþór skrifaði í dagbókina.
