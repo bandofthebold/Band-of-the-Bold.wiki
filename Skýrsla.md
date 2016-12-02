@@ -15,11 +15,11 @@ Allar deildir eru með sinn eigin prentara.
 
 Ingólfur sá um byggingu vefsíðunar.
 Ólafur setti upp serverin, og sá til þess að Sæþór skrifaði í dagbókina.
-Sæþór sá um Group policy á server, ásamt byggingu sameignar og Prentara á server. Hann skrifaði líka í dagbókina eins og honum var sagt, sem er gott.
+Sæþór sá um Group policy á server, ásamt byggingu sameignar og Prentara á server.
 Ég er að giska, en ég held að vinnuhlutfallið sé um það bil 1/3 fyrir hvern nemanda.
 
 Server'inn er með 100 windows 8 vélar, og Administrator vél. Á serverinnum er hægt að fara á vefsíðu sem heitir www.bold.is, og fjallar um Ministry of the Bold. Here is a link http://youtu.be/G8kuml9Q3ws?hd=1
 
 Næstu skref mundu örugglega tengjast mest vefsíðuni, eins og að bæta við meiri flippum. Að bæta við forriti með C# væri ekki slæm hugmynd ef hún væri framkvæmd rétt. Annað en það er líklega eitthvað server drasl sem við gleymdum.
 
-Samvinnan var fín. Við höfðum gott samband við hvorn annan, og ég sá til þess að Sæþór skrifaði í dagbókina. Við hittumst um það bil 2-4 sinnum í viku til að vinna í verkefninu.  
+Samvinnan var fín. Við höfðum gott samband við hvorn annan. Við hittumst um það bil 2-4 sinnum í viku til að vinna í verkefninu.  
