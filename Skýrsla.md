@@ -14,7 +14,7 @@ Tölvudeildin er staðsett í kjallaranum, og fær enga virðingu eða peninga. 
 Allar deildir eru með sinn eigin prentara.
 
 Ingólfur sá um byggingu vefsíðunar.
-Ólafur setti upp serverin, og sá til þess að Sæþór skrifaði í dagbókina.
+Ólafur setti upp serverin.
 Sæþór sá um Group policy á server, ásamt byggingu sameignar og Prentara á server.
 Ég er að giska, en ég held að vinnuhlutfallið sé um það bil 1/3 fyrir hvern nemanda.
 
