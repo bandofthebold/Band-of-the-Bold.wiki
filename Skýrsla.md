@@ -1,6 +1,6 @@
 Höfundar: Ólafur, Ingólfur og Sæþór.
 
-Þetta verkefni fjallar um fyrirtæki sem er rekið af ríkistjórninni. Tilgangurinn á bakvið þetta fyrirtæki er að gefa út bætur fyrir fólk sem þjáist að taugfræðilegum sjúkdómi sem ber latnenska heitið "Ducunt Currunt", en er betur þekkt sem "Running bold" á ensku.
+Þetta verkefni fjallar um fyrirtæki sem er rekið af ríkistjórninni. Tilgangurinn á bakvið þetta fyrirtæki er að gefa út bætur fyrir fólk sem þjáist að taugfræðilegum sjúkdómi sem ber heitið "Running Bold".
 Fólk sem ber þennan sjúkdóm getur ekki unnið, né stjórnað þörfini til að hlaupa á þennan hátt. Á vefsíðuni er hægt að finna myndbönd sem sýna hvernig þetta hlaup lítur út.
 
 Framkvæmdardeild stjórnar rekstri fyritækisins, og fylgist með vinnubrögðum hinna deildana.
