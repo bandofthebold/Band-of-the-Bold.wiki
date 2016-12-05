@@ -20,6 +20,5 @@ Sæþór sá um Group policy á server, ásamt byggingu sameignar og Prentara á
 
 Server'inn er með 100 windows 8 vélar, og Administrator vél. Á serverinnum er hægt að fara á vefsíðu sem heitir www.bold.is, og fjallar um Ministry of the Bold. Here is a link http://youtu.be/G8kuml9Q3ws?hd=1
 
-Næstu skref mundu örugglega tengjast mest vefsíðuni, eins og að bæta við meiri flippum. Að bæta við forriti með C# væri ekki slæm hugmynd ef hún væri framkvæmd rétt. Annað en það er líklega eitthvað server drasl sem við gleymdum.
-
+Næstu skref mundu örugglega tengjast mest vefsíðuni og server, eins og að bæta við meiri flippum. Að bæta við forriti með C# sem væri notað af fyrirtækinu til að gefa út bætur. Svo væri hægt að gera margt meira við server'inn.
 Samvinnan var fín. Við höfðum gott samband við hvorn annan. Við hittumst um það bil 2-4 sinnum í viku til að vinna í verkefninu.  
